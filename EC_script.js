@@ -1,4 +1,4 @@
-"use sritct"
+"use strict"
 
 setInterval(timeClock, 1000);
 
