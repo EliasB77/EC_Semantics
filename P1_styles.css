@@ -30,3 +30,13 @@ nav a {
   margin-left: auto;
   text-align: center;
 }
+
+p#clock{
+text-align: right;
+background-color: black;
+border: none;
+border-radius: 12px;
+padding: 5px;
+width: 10%;
+margin: 0 89%;
+}
